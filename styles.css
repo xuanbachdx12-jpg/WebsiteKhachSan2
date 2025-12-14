@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- PHẦN NỀN CHÍNH (HERO SECTION) --- */
+.hero-section {
+    /* Đặt chiều cao bằng 100% chiều cao màn hình người dùng */
+    height: 100vh; 
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Giữ header ở trên, content ở giữa */
+    color: white;
+    
+    /* Thuộc tính nền quan trọng nhất */
+    background-image: url(pexels-pixabay-210265.jpg); /* THAY ĐỔI ĐƯỜNG DẪN ẢNH CỦA BẠN TẠI ĐÂY */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Lớp phủ (Overlay) làm mờ nền để chữ dễ đọc */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.45); /* Màu đen với độ mờ 45% */
+}
+
+/* --- HEADER & NAVIGATION --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    position: relative; /* Để nằm trên overlay */
+    z-index: 10;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    font-family: 'Playfair Display', serif;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 400;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #c9a05a; /* Màu vàng sang trọng */
+}
+
+/* --- NỘI DUNG CHÍNH (HERO CONTENT) --- */
+.hero-content {
+    text-align: center;
+    padding-bottom: 15vh; /* Đẩy nội dung lên trên một chút so với đáy */
+    position: relative;
+    z-index: 10;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    margin-bottom: 10px;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #c9a05a; /* Màu nhấn sang trọng */
+    color: white;
+    padding: 15px 40px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    box-shadow: 0 4px 15px rgba(201, 160, 90, 0.5);
+}
+
+.cta-button:hover {
+    background-color: #a68143;
+}
+
+/* --- CÁC PHẦN KHÁC (SECTION/FOOTER) --- */
+.content-section {
+    padding: 60px 5%;
+    text-align: center;
+    background: #f9f9f9;
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 5%;
+}
